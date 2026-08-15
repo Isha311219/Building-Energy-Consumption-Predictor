@@ -74,11 +74,6 @@ python train_model.py
 Bash
 python app.py
 
-## 📸 Screenshots
-<img width="862" height="802" alt="Screenshot 2025-08-22 223659" src="https://github.com/user-attachments/assets/dc75ccba-9d18-4c5d-92b2-f3fad7099254" />
-
-
-
 📡 Sample API Endpoints & Routes
 Route       Method     Description
 /           GET        Renders the main user input form

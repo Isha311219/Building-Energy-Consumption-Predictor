@@ -1,4 +1,5 @@
-📸 Screenshots
+
+
 <img width="862" height="802" alt="Screenshot 2025-08-22 223659" src="https://github.com/user-attachments/assets/a1bfc9e9-7799-4692-9e10-796ceaa8b530" />
 <img width="383" height="437" alt="graph" src="https://github.com/user-attachments/assets/1c2a0da9-4bec-40f2-908b-01d4edd92945" />
 
@@ -56,25 +57,20 @@ Prerequisites
 Make sure you have Python 3.9+ installed on your system.
 
 1. Clone the Repository
-Bash
 git clone [https://github.com/Isha311219/Building-Energy-Consumption-Predictor.git](https://github.com/Isha311219/Building-Energy-Consumption-Predictor.git)
 cd Building-Energy-Consumption-Predictor
 
 2. Set Up a Virtual Environment
-PowerShell
 python -m venv .venv
 .venv\Scripts\Activate
 
 3. Install Dependencies
-Bash
 pip install -r requirements.txt
 
 4. (Optional) Retrain the Model
-Bash
 python train_model.py
 
 5. Start the Application
-Bash
 python app.py
 
 📡 Sample API Endpoints & Routes

@@ -28,7 +28,7 @@ An end-to-end Machine Learning web application designed to forecast building ene
 ---
 
 ## 📂 Project Structure
-
+```text
 Building-Energy-Consumption-Predictor/
 │
 ├── templates/                 # Web interface HTML templates

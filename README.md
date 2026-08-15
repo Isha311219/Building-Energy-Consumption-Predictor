@@ -61,20 +61,16 @@ git clone [https://github.com/Isha311219/Building-Energy-Consumption-Predictor.g
 cd Building-Energy-Consumption-Predictor
 
 2. Set Up a Virtual Environment
-```bash
 python -m venv .venv
 .venv\Scripts\Activate
 
 3. Install Dependencies
-```bash
 pip install -r requirements.txt
 
 4. (Optional) Retrain the Model
-```bash
 python train_model.py
 
 5. Start the Application
-```bash
 python app.py
 
 📡 Sample API Endpoints & Routes

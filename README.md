@@ -1,4 +1,8 @@
 <img width="862" height="802" alt="Screenshot 2025-08-22 223659" src="https://github.com/user-attachments/assets/a1bfc9e9-7799-4692-9e10-796ceaa8b530" />
+<img width="383" height="437" alt="graph" src="https://github.com/user-attachments/assets/1c2a0da9-4bec-40f2-908b-01d4edd92945" />
+
+
+
 # 🏢 Building Energy Consumption Predictor
 
 ![Python](https://img.shields.io/badge/Python-3.9+-3776AB?style=for-the-badge&logo=python&logoColor=white)

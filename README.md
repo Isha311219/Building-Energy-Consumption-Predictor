@@ -29,7 +29,6 @@ An end-to-end Machine Learning web application designed to forecast building ene
 
 ## 📂 Project Structure
 
-```text
 Building-Energy-Consumption-Predictor/
 │
 ├── templates/                 # Web interface HTML templates
@@ -44,3 +43,47 @@ Building-Energy-Consumption-Predictor/
 ├── scaler.pkl                 # Serialized feature scaling pipeline
 ├── predictions_history.csv    # Dynamic log of calculated predictions
 └── requirements.txt           # Python dependencies and packages
+
+
+## 📸 Screenshots
+<img width="862" height="802" alt="Screenshot 2025-08-22 223659" src="https://github.com/user-attachments/assets/a03741a8-5524-4865-8d25-9d6059606ee2" />
+
+<img width="383" height="437" alt="WhatsApp Image 2026-08-15 at 3 42 31 PM" src="https://github.com/user-attachments/assets/0b0c4238-021f-4a9b-8ea5-1501990f1d8a" />
+
+
+⚙️ How to Run Locally
+Prerequisites
+Make sure you have Python 3.9+ installed on your system.
+
+1. Clone the Repository
+Bash
+git clone [https://github.com/Isha311219/Building-Energy-Consumption-Predictor.git](https://github.com/Isha311219/Building-Energy-Consumption-Predictor.git)
+cd Building-Energy-Consumption-Predictor
+2. Set Up a Virtual Environment
+Windows (PowerShell):
+
+PowerShell
+python -m venv .venv
+.venv\Scripts\Activate
+macOS/Linux:
+
+Bash
+python3 -m venv .venv
+source .venv/bin/activate
+3. Install Dependencies
+Bash
+pip install -r requirements.txt
+4. (Optional) Retrain the Model
+If you want to train the model from scratch on fresh data:
+
+Bash
+python train_model.py
+5. Start the Application
+Bash
+python app.py
+
+
+📡 Sample API Endpoints & Routes
+Route       Method     Description
+/           GET        Renders the main user input form
+/predict    POST       Accepts form input values, processes features, and returns energy prediction

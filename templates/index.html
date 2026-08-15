@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Building Energy Predictor</title>
+    <style>
+        body { font-family: Arial, sans-serif; text-align: center; background: #f2f2f2; }
+        form { background: white; padding: 20px; display: inline-block; margin-top: 40px; border-radius: 10px; box-shadow: 0 0 10px #ccc; }
+        input, select { width: 200px; padding: 8px; margin: 8px; border-radius: 5px; border: 1px solid #888; }
+        button { background: #007bff; color: white; padding: 10px 20px; border: none; border-radius: 5px; cursor: pointer; }
+        button:hover { background: #0056b3; }
+    </style>
+</head>
+<body>
+
+<h2>🏢 Building Energy Consumption Predictor</h2>
+
+<form action="/predict" method="POST">
+
+    <label>Building Type:</label><br>
+    <select name="building_type" required>
+        <option value="">Select</option>
+        <option value="Residential">Residential</option>
+        <option value="Commercial">Commercial</option>
+        <option value="Industrial">Industrial</option>
+    </select><br>
+
+    <label>Day Type:</label><br>
+    <select name="day_type" required>
+        <option value="">Select</option>
+        <option value="Weekday">Weekday</option>
+        <option value="Weekend">Weekend</option>
+    </select><br>
+
+    <label>Square Footage:</label><br>
+    <input type="number" name="sqft" required><br>
+
+    <label>Number of Occupants:</label><br>
+    <input type="number" name="occupants" required><br>
+
+    <label>Number of Appliances:</label><br>
+    <input type="number" name="appliances" required><br>
+
+    <label>Average Temperature (°C):</label><br>
+    <input type="number" name="temperature" required><br>
+
+    <button type="submit">Predict Energy</button>
+</form>
+
+</body>
+</html>

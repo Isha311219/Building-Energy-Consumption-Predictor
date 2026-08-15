@@ -1,0 +1,4 @@
+BuildingType,SquareFootage,Occupants,Appliances,Temperature,DayType,EnergyConsumption
+Residential,1200,4,10,25,Weekday,400
+Commercial,5000,50,200,22,Weekend,3000
+Industrial,10000,200,500,20,Weekday,12000

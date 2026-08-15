@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Result</title>
+</head>
+<body style="text-align:center; font-family: Arial;">
+    <h2>🔹 Prediction Result</h2>
+    <p><b>Predicted Energy:</b> {{ prediction }} kWh</p>
+    <p><b>Closest Actual Energy:</b> {{ actual }} kWh</p>
+
+    <h3>📊 Predicted vs Actual</h3>
+    <img src="{{ bar_url }}" width="400">
+
+    <h3>📈 Prediction History</h3>
+    <img src="{{ line_url }}" width="500">
+
+    <br><br>
+    <a href="/" style="text-decoration:none; background:#007bff; color:white; padding:10px 20px; border-radius:5px;">Predict Again</a>
+</body>
+</html>

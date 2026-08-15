@@ -1,0 +1,47 @@
+from flask import Flask, render_template, request
+
+app = Flask(__name__)
+
+# Home page
+@app.route('/')
+def home():
+    return render_template('index.html')
+
+# Prediction route
+@app.route('/predict', methods=['POST'])
+def predict():
+    try:
+        # Safely get form data
+        building_type = request.form.get('building_type')
+        square_footage = request.form.get('square_footage')
+        num_occupants = request.form.get('num_occupants')
+        appliances = request.form.get('appliances')
+        avg_temp = request.form.get('avg_temp')
+        day_type = request.form.get('day_type')
+
+        # Check for missing data
+        if not all([building_type, square_footage, num_occupants, appliances, avg_temp, day_type]):
+            return "Missing data! Please fill all fields.", 400
+
+        # Convert numeric values safely
+        square_footage = float(square_footage)
+        num_occupants = int(num_occupants)
+        appliances = int(appliances)
+        avg_temp = float(avg_temp)
+
+        # Example prediction logic (replace with your ML model)
+        energy_consumption = square_footage * 0.5 + num_occupants * 10 + appliances * 5 - avg_temp * 2
+        if building_type == 'Commercial':
+            energy_consumption *= 1.2
+        elif building_type == 'Industrial':
+            energy_consumption *= 1.5
+        if day_type == 'Weekend':
+            energy_consumption *= 0.9
+
+        return f"Predicted Energy Consumption: {energy_consumption:.2f} kWh"
+
+    except ValueError:
+        return "Invalid input! Please enter numbers correctly.", 400
+
+if __name__ == "__main__":
+    app.run(debug=True)
